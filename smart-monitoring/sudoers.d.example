@@ -1,0 +1,4 @@
+# Zabbix can run smartctl without password (read-only)
+# Install: sudo install -m 440 -o root -g root sudoers.d.example /etc/sudoers.d/zabbix-smartctl
+zabbix ALL=(root) NOPASSWD: /usr/sbin/smartctl
+Defaults:zabbix !requiretty
